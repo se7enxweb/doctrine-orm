@@ -1,5 +1,5 @@
 {
-    "name": "doctrine/orm",
+    "name": "se7enxweb/doctrine-orm",
     "type": "library",
     "description": "Object-Relational-Mapper for PHP",
     "keywords": ["orm", "database"],
@@ -15,8 +15,11 @@
     "config": {
         "sort-packages": true
     },
+    "replace": {
+        "doctrine/orm": "self.version"
+    },
     "require": {
-        "php": "^7.1",
+        "php": "^7.1 || ^8.0",
         "ext-pdo": "*",
         "composer/package-versions-deprecated": "^1.8",
         "doctrine/annotations": "^1.11.1",
